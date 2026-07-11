@@ -126,8 +126,7 @@ enfoque:    IaC - DevSecOps - Cloud - Automatizacion
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=BrayanUmba&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrayanUmba&layout=compact&theme=github_dark&hide_border=true" width="41%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=BrayanUmba&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D" width="55%" />
 
 </div>
 
